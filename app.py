@@ -1,8 +1,7 @@
 
-
 def hello_world():
-    return "Hello , World"
+    return "Hello, World!"
 
 
-    if_name_=="_main_":
+if __name__ == "__main__":
     print(hello_world())
